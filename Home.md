@@ -8,7 +8,7 @@
 * Разбиение длинных фраз на более короткие.
 * Разбиение видеофайла по получившимся субтитрам на видео и аудио фрагменты и генерация tsv файла для Anki.
 
-В общем, эта программа, в некотором роде, просто облегченная/урезанная версия subs2srs, только с предварительным объединением отдельных субтитров в фразы.
+В общем, эта программа, в некотором роде, просто облегченная/урезанная версия subs2srs (http://subs2srs.sourceforge.net/), только с предварительным объединением отдельных субтитров в фразы.
 
 # Описание интерфейса
 
@@ -62,3 +62,30 @@
 4. Заново просматривается видеофрагмент.
 
 В зависимости от сложности карточки некоторые пункты пропускаются, заменяются или адаптируются под себя.
+
+# Скачать
+
+Программа написана на питоне. Скорее всего будет работать на любой платформе.
+
+Windows 32-bit - 
+Windows 64-bit - 
+Linux & MacOS - см. инструкцию ниже
+
+# Linux 
+
+Для запуска необходимо установить ffmpeg и ffprobe (входит в комплект ffmpeg), python 2.7 и PySide (который требует Qt).
+
+Инструкция для Ubuntu 14.04
+1. Установка ffmpeg
+
+`sudo add-apt-repository ppa:mc3man/trusty-media
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get install ffmpeg`
+
+3. Установка Qt и PySide
+
+`sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev python-pip
+
+pip install pyside
+`
