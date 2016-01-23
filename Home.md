@@ -73,19 +73,30 @@
 
 В зависимости от сложности карточки некоторые пункты пропускаются, заменяются или адаптируются под себя.
 
+Пример просмотра таким образом (все 4 шага) одной карточки:
+
+* Three Men in a Boat (1975) -> https://www.youtube.com/watch?v=81zzAKm1OCQ
+
+* Sharpe's Rifles (1993) -> https://www.youtube.com/watch?v=OkJuZ83HD_Q
+
+* Shrek (2001) -> https://www.youtube.com/watch?v=ueJfsp8OkTo
+
 # Скачать
 
 Программа написана на питоне. Скорее всего будет работать на любой платформе.
 
 Windows 32-bit - 
+
 Windows 64-bit - 
+
 Linux & MacOS - см. инструкцию ниже
 
-# Linux 
+# Linux & MacOS
 
 Для запуска необходимо установить ffmpeg и ffprobe (входит в комплект ffmpeg), python 2.7 и PySide (который требует Qt).
 
-Инструкция для Ubuntu 14.04
+### Инструкция для Ubuntu 14.04
+
 1. Установка ffmpeg
 
 `sudo add-apt-repository ppa:mc3man/trusty-media
@@ -93,11 +104,11 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get install ffmpeg`
 
-3. Установка Qt и PySide
+2. Установка Qt и PySide
 
 `sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev python-pip`
 
-`pip install pyside`
+`sudo pip install pyside`
 
 # Добавление шаблона карточек в Anki
 
@@ -110,4 +121,3 @@ sudo apt-get install ffmpeg`
 2. В Anki с помощью меню File -> Import... выбрать только что созданный tsv файл. В Import Options выбрать шаблон movies2anki. В Deck создать новую колоду (для удобства если добавляется следующая серия можно сначала выбрать колоду с предыдущей серией, потом нажать Add, тогда в Deck Name будет автоматически подставлено имя выбранной колоды, останется изменить только цифру серии на следующую и нажать OK)
 
 3. Дождаться завершения процесса создания карточек и импортировать получившиеся видео и аудио фрагменты в collection.media директорию программы Anki.
-
