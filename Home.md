@@ -97,14 +97,17 @@ Linux & MacOS - см. инструкцию ниже
 
 ### Инструкция для Ubuntu 14.04
 
-1. Установка ffmpeg
+* Установка ffmpeg
 
-`sudo add-apt-repository ppa:mc3man/trusty-media
-sudo apt-get update
-sudo apt-get dist-upgrade
-sudo apt-get install ffmpeg`
+`sudo add-apt-repository ppa:mc3man/trusty-media`
 
-2. Установка Qt и PySide
+`sudo apt-get update`
+
+`sudo apt-get dist-upgrade`
+
+`sudo apt-get install ffmpeg`
+
+* Установка Qt и PySide
 
 `sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev python-pip`
 
