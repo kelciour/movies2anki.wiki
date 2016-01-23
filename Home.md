@@ -52,6 +52,14 @@
 
    * is_ignore_sdh_subtitle - игнорировать при чтении субтитры для слабослышаших (по умолчанию - да (True)). Т.е. при загрузке субтитров будут проигнорированы субтитр: "[Laughter]" или "(Cannon fire) (Soldiers chanting)", но оставлен субтитр "(Clears throat) South Essex!"
 
+# Пример карточки в Anki
+
+Лицевая сторона: содержит английский транскрипт и видеофрагмент.
+
+![](https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png)
+
+Оборотная сторона: содержит копию лицевой стороны (т.е. английский транскрипт и видеофрагмент), аудиофрагмент и русский перевод (если были добавлены русские субтитры).
+
 # Просмотр фильма
 
 Один из вариантов просмотра карточки следующий:
@@ -85,7 +93,19 @@ sudo apt-get install ffmpeg`
 
 3. Установка Qt и PySide
 
-`sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev python-pip
+`sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.7-dev libxml2-dev libxslt1-dev qtmobility-dev libqtwebkit-dev python-pip`
 
-pip install pyside
-`
+`pip install pyside`
+
+# Добавление шаблона карточек в Anki
+
+Запустить Anki. После открыть скачанный movies2anki-sample.apkg. При импорте колоды с примерами карточек также будет импортирован и шаблон карточки.
+
+# Как импортировать в Anki
+
+1. С помощью movies2anki запустить процесс создания карточек.
+
+2. В Anki с помощью меню File -> Import... выбрать только что созданный tsv файл. В Import Options выбрать шаблон movies2anki. В Deck создать новую колоду (для удобства если добавляется следующая серия можно сначала выбрать колоду с предыдущей серией, потом нажать Add, тогда в Deck Name будет автоматически подставлено имя выбранной колоды, останется изменить только цифру серии на следующую и нажать OK)
+
+3. Дождаться завершения процесса создания карточек и импортировать получившиеся видео и аудио фрагменты в collection.media директорию программы Anki.
+
