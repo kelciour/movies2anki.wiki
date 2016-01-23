@@ -87,7 +87,7 @@
 
 Windows 32-bit - https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki-win32.zip
 
-Windows 64-bit - 
+Windows 64-bit - https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki-win64.zip
 
 Linux & MacOS - см. инструкцию ниже
 
