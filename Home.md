@@ -151,9 +151,9 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
 * Настройка AnkiDroid (Preferences -> AnkiDroid)
 
-  * Добавлен AnkiWeb аккаунт
-  * Снята галочка с "Fetch media on sync" (т.к. media синхронизирую вручную)
-  * Снята галочка с "Automatic synchronization" (т.к. удобнее вручную)
+  * Добавить AnkiWeb аккаунт
+  * Снять галочка с "Fetch media on sync" (если media синхронизируется вручную)
+  * Снять галочка с "Automatic synchronization" (если удобнее вручную)
 
 1. Карточки добавляются на компьютере, затем с помощью AnkiWeb (https://ankiweb.net) синхронизируются с AnkiDroid (без media). 
 
