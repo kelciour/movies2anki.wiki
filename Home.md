@@ -91,9 +91,9 @@
 
 Программа написана на питоне. Скорее всего будет работать на любой платформе.
 
-Windows 32-bit - [movies2anki-win32.zip](https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki-win32.zip)
+Windows 32-bit - [movies2anki-win32.zip](https://github.com/kelciour/movies2anki/releases/download/v1.0/movies2anki-win32.zip)
 
-Windows 64-bit - [movies2anki-win64.zip](https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki-win64.zip)
+Windows 64-bit - [movies2anki-win64.zip](https://github.com/kelciour/movies2anki/releases/download/v1.0/movies2anki-win64.zip)
 
 Видео по установке и настройке в Windows -> https://www.youtube.com/watch?v=Uu9oT5z08Is
 
