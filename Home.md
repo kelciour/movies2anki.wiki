@@ -64,11 +64,11 @@
 
 Лицевая сторона: содержит английский транскрипт и видеофрагмент.
 
-![](https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png)
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png" width="642" height="656">
 
 Оборотная сторона: содержит копию лицевой стороны (т.е. английский транскрипт и видеофрагмент), аудиофрагмент и русский перевод (если были добавлены русские субтитры).
 
-![](https://dl.dropboxusercontent.com/u/58886000/GitHub/back.png)
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/back.png" width="642" height="656">
 
 # Просмотр фильма
 
