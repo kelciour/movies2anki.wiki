@@ -34,7 +34,7 @@ sudo pip install pyside
 
 movies2anki requres Python 2.7, FFmpeg, Qt and PySide.
 
-* Python 2.7 probably is already preinstalled. If not - https://www.python.org
+* Python 2.7 probably is already installed.
 * FFmpeg - https://www.ffmpeg.org/download.html
 * Qt and PySide - http://pyside.readthedocs.org/en/latest/installing/macosx.html
 
