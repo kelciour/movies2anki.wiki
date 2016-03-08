@@ -1,20 +1,18 @@
-## movies2anki
+##  movies2anki
 
-Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it useful for improving my listening skills.
+Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills and handy for watching foreign movies on my phone.
 
 Inspired by subs2srs.
 
 ## Installation
 
-Require Python 2.7, FFmpeg, Qt and PySide.
-
 #### Windows
 
-https://github.com/kelciour/movies2anki/releases
+Latest binaries available here - https://github.com/kelciour/movies2anki/releases
 
 #### Linux
 
-Instruction for Ubuntu 14.04
+**Instruction for Ubuntu 14.04**
 
 * Installing FFmpeg
 
@@ -32,14 +30,12 @@ sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.
 sudo pip install pyside
 ```
 
-* Launching movies2anki
-
-Download archive with movies2anki.py from [https://github.com/kelciour/movies2anki/archive/master.zip](https://github.com/kelciour/movies2anki/archive/master.zip), open Terminal (Ctrl+T)
-
-```shell
-python movies2anki.py
-```
-
 #### MacOS
+
+movies2anki requres Python 2.7, FFmpeg, Qt and PySide.
+
+* Python 2.7 probably is already preinstalled. If not - https://www.python.org
+* FFmpeg - https://www.ffmpeg.org/download.html
+* Qt and PySide - http://pyside.readthedocs.org/en/latest/installing/macosx.html
 
 ## Usage
