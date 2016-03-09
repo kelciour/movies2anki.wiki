@@ -1,4 +1,4 @@
-##  movies2anki
+#  movies2anki
 
 Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills.
 
@@ -7,6 +7,10 @@ Inspired by subs2srs.
 ## Interface
 
 <img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki.png" width="775" height="499">
+
+#### Card Example
+
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png" width="642" height="656">
 
 ## Usage
 
@@ -44,9 +48,9 @@ https://www.youtube.com/watch?v=Uu9oT5z08Is
 
 Latest version available here - https://github.com/kelciour/movies2anki/releases
 
-For Linux & MaxOS users: Python 2.7, FFmpeg, Qt and PySide id required to run movies2anki.
+> For Linux & MaxOS users: Python 2.7, FFmpeg, Qt and PySide installed required to run movies2anki.
 
-**Instruction for Ubuntu 14.04**
+#### Instructions for Ubuntu 14.04
 
 * Installing Python 2.7
 
@@ -68,18 +72,8 @@ sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.
 sudo pip install pyside
 ```
 
-#### MacOS
+#### Instructions for MacOS
 
 * Python 2.7 probably is already installed.
 * FFmpeg - https://www.ffmpeg.org/download.html
 * Qt and PySide - http://pyside.readthedocs.org/en/latest/installing/macosx.html
-
-#### Card Example
-
-**Front side**
-
-<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png" width="642" height="656">
-
-**Back side**
-
-<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/back.png" width="642" height="656">
