@@ -93,3 +93,9 @@ python movies2anki.py
 #### Troubleshooting
 
 Close movies2anki and look at "log.txt" in movies2anki folder.
+
+#### Additional Options
+
+File config.ini contains:
+* is_write_output_subtitles - write generated subtitles with phrases on disk (default - False)
+* is_ignore_sdh_subtitle - ignore SDH subtitles (default - True)
