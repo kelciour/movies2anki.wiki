@@ -4,15 +4,53 @@ Convert movies with subtitles to watch them with Anki. The movie will be splitte
 
 Inspired by subs2srs.
 
-## Installation
+## Interface
 
-#### Windows
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki.png" width="775" height="499">
 
-Latest binaries available here - https://github.com/kelciour/movies2anki/releases
+## Usage
 
-#### Linux
+1. Install Anki
+
+http://ankisrs.net/
+
+2. Download movies2anki and install dependencies (for Linux and MaxOS)
+
+See the Download section below.
+
+3. Import movies2anki card template into Anki
+
+Open Anki -> go to the File menu -> Import -> Open movies2anki-sample.apkg
+
+4. Use movies2anki to generate cards
+
+5. Import into Anki
+
+* Open Anki
+* Menu File -> Import -> Open generated .tsv file
+* In the Import dialogue select:
+  * Type - "movies2anki"
+  * Deck
+  * "Fields separated by: Tab"
+  * Import even if existing note has same first field
+  * Allow HTML in fields
+* Click "Import"
+
+* Copy all files from .media folder into collection.media folder [http://ankisrs.net/docs/manual.html#files](test)
+
+https://www.youtube.com/watch?v=Uu9oT5z08Is
+
+## Download
+
+Latest version available here - https://github.com/kelciour/movies2anki/releases
+
+For Linux & MaxOS users: Python 2.7, FFmpeg, Qt and PySide id required to run movies2anki.
 
 **Instruction for Ubuntu 14.04**
+
+* Installing Python 2.7
+
+Nothing to do. Python 2.7 is already installed.
 
 * Installing FFmpeg
 
@@ -32,10 +70,16 @@ sudo pip install pyside
 
 #### MacOS
 
-movies2anki requres Python 2.7, FFmpeg, Qt and PySide.
-
 * Python 2.7 probably is already installed.
 * FFmpeg - https://www.ffmpeg.org/download.html
 * Qt and PySide - http://pyside.readthedocs.org/en/latest/installing/macosx.html
 
-## Usage
+#### Card Example
+
+**Front side**
+
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/front.png" width="642" height="656">
+
+**Back side**
+
+<img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/back.png" width="642" height="656">
