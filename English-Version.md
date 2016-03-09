@@ -1,6 +1,6 @@
 ##  movies2anki
 
-Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills and handy for watching foreign movies on my phone.
+Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills.
 
 Inspired by subs2srs.
 
@@ -10,25 +10,23 @@ Inspired by subs2srs.
 
 ## Usage
 
-1. Install Anki
-
-http://ankisrs.net/
+1. Install Anki (http://ankisrs.net/)
 
 2. Download movies2anki and install dependencies (for Linux and MaxOS)
 
-See the Download section below.
+  See the Download section below.
 
 3. Import movies2anki card template into Anki
 
-Open Anki -> go to the File menu -> Import -> Open movies2anki-sample.apkg
+  Open Anki, go to the File menu, select Import, open movies2anki-sample.apkg
 
 4. Use movies2anki to generate cards
 
 5. Import into Anki
 
 * Open Anki
-* Menu File -> Import -> Open generated .tsv file
-* In the Import dialogue select:
+* Menu File, Import, open generated "deck_name.tsv" file
+* In the Import Dialog select:
   * Type - "movies2anki"
   * Deck
   * "Fields separated by: Tab"
@@ -36,7 +34,9 @@ Open Anki -> go to the File menu -> Import -> Open movies2anki-sample.apkg
   * Allow HTML in fields
 * Click "Import"
 
-* Copy all files from .media folder into collection.media folder [http://ankisrs.net/docs/manual.html#files](test)
+* Copy all files from "deck_name.media" folder into [collection.media](http://ankisrs.net/docs/manual.html#files) folder.
+
+#### Video
 
 https://www.youtube.com/watch?v=Uu9oT5z08Is
 
