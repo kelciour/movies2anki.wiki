@@ -90,12 +90,6 @@ sudo pip install pyside
 python movies2anki.py
 ```
 
-#### Instructions for MacOS
-
-* Python 2.7 probably is already installed.
-* FFmpeg - https://www.ffmpeg.org/download.html
-* Qt and PySide - http://pyside.readthedocs.org/en/latest/installing/macosx.html
-
 #### Troubleshooting
 
 Close movies2anki and look at "log.txt" in movies2anki folder.
