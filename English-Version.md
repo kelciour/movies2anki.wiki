@@ -84,6 +84,12 @@ sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.
 sudo pip install pyside
 ```
 
+* Open terminal and run movies2anki
+
+```shell
+python movies2anki.py
+```
+
 #### Instructions for MacOS
 
 * Python 2.7 probably is already installed.
