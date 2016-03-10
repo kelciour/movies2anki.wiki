@@ -23,7 +23,7 @@ This card template I use on my phone. To use on desktop it may be helpful to ins
 
 1. Install Anki (http://ankisrs.net/)
 
-2. Download movies2anki and install dependencies (for Linux and MaxOS)
+2. Download movies2anki and install dependencies (for Linux and MacOS)
 
   See the Download section below.
 
