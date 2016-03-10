@@ -4,13 +4,6 @@ Convert movies with subtitles to watch them with [Anki](http://ankisrs.net). The
 
 Inspired by [subs2srs](http://subs2srs.sourceforge.net/).
 
-## Features
-
-* Join subtitles into phrases
-* Split long phrases
-* Split video into separate phrases
-* Generate .tsv file for Anki
-
 ## Interface
 
 <img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki.png" width="775" height="499">
