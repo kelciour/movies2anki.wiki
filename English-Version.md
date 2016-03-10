@@ -27,7 +27,7 @@ This card template I use on my phone. To use on desktop it may be helpful to ins
 
 3. Import movies2anki card template into Anki
 
-  Open Anki, go to the File menu, select Import, open movies2anki-sample.apkg
+  Open Anki, go to the menu File, select Import, open movies2anki-sample.apkg
 
 4. Use movies2anki to generate cards
 
