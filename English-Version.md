@@ -58,7 +58,7 @@ This card template I use on my phone. To use it on desktop may be helpful to ins
 
 ## Download
 
-Latest windows binaries available here - https://github.com/kelciour/movies2anki/releases
+For Windows - https://github.com/kelciour/movies2anki/releases
 For Linux and MacOS - [movies2anki-master.zip](https://github.com/kelciour/movies2anki/archive/master.zip)
 
 > For Linux & MacOS users: Python 2.7, FFmpeg, Qt and PySide installed is required to run movies2anki.
