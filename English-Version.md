@@ -9,7 +9,7 @@ Inspired by [subs2srs](http://subs2srs.sourceforge.net/).
 <img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/movies2anki.png" width="775" height="499">
 
 * Second subtitle is optional
-* Movie mode
+* Movie mode:
   * Change end times of phrases to the next phrase's start time
   * Add empty phrase if the first subtitle starts after 15 seconds
 
