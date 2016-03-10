@@ -88,5 +88,5 @@ Close movies2anki and look at "log.txt" in the movies2anki folder.
 #### Additional Options
 
 File config.ini contains:
-* is_write_output_subtitles - write generated subtitles with phrases next to the video (default - False)
+* is_write_output_subtitles - write subtitles with phrases next to the video (default - False)
 * is_ignore_sdh_subtitle - ignore SDH subtitles (default - True)
