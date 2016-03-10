@@ -31,7 +31,7 @@ This card template I use on my phone. To use on desktop it may be helpful to ins
 
 4. Use movies2anki to generate cards
 
-5. Import into Anki
+5. Import cards into Anki
   * Open Anki
   * Menu File, Import, open generated "deck_name.tsv" file
   * In the Import Dialog select:
