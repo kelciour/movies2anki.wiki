@@ -25,8 +25,6 @@ This card template I use on my phone. To use on desktop it may be helpful to ins
 
 2. Download movies2anki and install dependencies (for Linux and MacOS)
 
-  See the Download section below.
-
 3. Import movies2anki card template into Anki
 
   Open Anki, go to the File menu, select Import, open movies2anki-sample.apkg
