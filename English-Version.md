@@ -1,6 +1,6 @@
 #  movies2anki
 
-Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills.
+Convert movies with subtitles to watch them with [Anki](http://ankisrs.net). The movie will be splitted into separate scenes/phrases. I found it useful for improving my listening skills.
 
 Inspired by [subs2srs](http://subs2srs.sourceforge.net/).
 
