@@ -75,7 +75,7 @@ sudo apt-get install build-essential git cmake libqt4-dev libphonon-dev python2.
 sudo pip install pyside
 ```
 
-* Open Terminal and run this command inside movies2anki folder
+* Open Terminal and run this command inside the movies2anki folder
 
 ```shell
 python movies2anki.py
@@ -83,7 +83,7 @@ python movies2anki.py
 
 #### Troubleshooting
 
-Close movies2anki and look at "log.txt" in movies2anki folder.
+Close movies2anki and look at "log.txt" in the movies2anki folder.
 
 #### Additional Options
 
