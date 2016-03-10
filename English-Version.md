@@ -2,7 +2,7 @@
 
 Convert movies with subtitles to watch them with Anki. The movie will be splitted into separate scenes/phrases. I found it is useful for improving my listening skills.
 
-Inspired by subs2srs.
+Inspired by [subs2srs](http://subs2srs.sourceforge.net/).
 
 ## Features
 
@@ -23,6 +23,8 @@ Inspired by subs2srs.
 ## Anki Card Example (Front & Back)
 
 <img src="https://dl.dropboxusercontent.com/u/58886000/GitHub/front-back-hints.png" width="775" height="396">
+
+This card template I am using on my phone. To use it on desktop may be helpful to install addon ["Replay buttons on card"](https://ankiweb.net/shared/info/498789867).
 
 ## Usage
 
