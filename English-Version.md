@@ -41,18 +41,16 @@ This card template I use on my phone. To use it on desktop may be helpful to ins
 4. Use movies2anki to generate cards
 
 5. Import into Anki
-
-* Open Anki
-* Menu File, Import, open generated "deck_name.tsv" file
-* In the Import Dialog select:
-  * Type - "movies2anki"
-  * Deck
-  * "Fields separated by: Tab"
-  * Import even if existing note has same first field
-  * Allow HTML in fields
-* Click "Import"
-
-* Copy all files from "deck_name.media" folder into [collection.media](http://ankisrs.net/docs/manual.html#files) folder.
+  * Open Anki
+  * Menu File, Import, open generated "deck_name.tsv" file
+  * In the Import Dialog select:
+    * Type - "movies2anki"
+    * Deck
+    * "Fields separated by: Tab"
+    * Import even if existing note has same first field
+    * Allow HTML in fields
+  * Click "Import"
+6. Copy all files from "deck_name.media" folder into [collection.media](http://ankisrs.net/docs/manual.html#files) folder.
 
   #### Video
 
@@ -60,7 +58,8 @@ This card template I use on my phone. To use it on desktop may be helpful to ins
 
 ## Download
 
-Latest version available here - https://github.com/kelciour/movies2anki/releases
+Latest windows binaries available here - https://github.com/kelciour/movies2anki/releases
+For Linux and MacOS - https://github.com/kelciour/movies2anki/archive/master.zip
 
 > For Linux & MacOS users: Python 2.7, FFmpeg, Qt and PySide installed is required to run movies2anki.
 
