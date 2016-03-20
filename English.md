@@ -98,5 +98,5 @@ File config.ini contains:
 * is_write_output_subtitles - write subtitles with phrases next to the video (default - False)
 * is_ignore_sdh_subtitle - ignore SDH subtitles (default - True)
 * is_add_dir_to_media_path - add "deck_name.media/" to media path in Audio and Video fields (default - False)
-  - If this option is True then you will need to copy "deck_name.media" folder itself into collection.media. 
-  - But "Check Media..." in Anki won't working with this cards.
+  - If this option is True then you will need to copy "deck_name.media" folder itself into collection.media
+  - But "Check Media..." option in Anki won't working with this cards
