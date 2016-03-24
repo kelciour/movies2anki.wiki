@@ -99,7 +99,7 @@ Windows 32-bit - [movies2anki-win32.zip](https://github.com/kelciour/movies2anki
 
 Windows 64-bit - [movies2anki-win64.zip](https://github.com/kelciour/movies2anki/releases/download/v1.2/movies2anki-win64.zip)
 
-Видео по установке и настройке в Windows -> https://www.youtube.com/watch?v=Uu9oT5z08Is
+> Видео по установке и настройке в Windows -> https://www.youtube.com/watch?v=Uu9oT5z08Is
 
 Linux & MacOS - https://github.com/kelciour/movies2anki (последняя версия скрипта, шаблон карточки (movies2anki-sample.apkg) и инструкция по установке).
 
