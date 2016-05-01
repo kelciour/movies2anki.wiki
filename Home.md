@@ -4,6 +4,8 @@
 
 Инструкция к программе Anki - [Anki Essentials](https://alexvermeer.com/anki-essentials/).
 
+По вопросам и предложениям пишите на kelciour@gmail.com
+
 # Возможности программы
 
 * Объединение субтитров в фразы.
