@@ -85,7 +85,7 @@
 
    * is_write_output_subtitles - сохранять ли получившиеся субтитры на диск (по умолчанию - не сохранять (False))
 
-   * is_ignore_sdh_subtitle - игнорировать при чтении субтитры для слабослышаших (по умолчанию - да (True)). Т.е. при загрузке субтитров будут проигнорированы субтитр: "[Laughter]" или "(Cannon fire) (Soldiers chanting)", но оставлен субтитр "(Clears throat) South Essex!"
+   * is_ignore_sdh_subtitle - игнорировать при чтении субтитры для слабослышащих (по умолчанию - да (True)). Т.е. при загрузке субтитров будут проигнорированы субтитр: "[Laughter]" или "(Cannon fire) (Soldiers chanting)", но оставлен субтитр "(Clears throat) South Essex!"
 
    * is_add_dir_to_media_path - добавляет "имя\_колоды.media/" к пути для медиа к Audio и Video полям карточки (по умолчанию - False). 
      
@@ -131,18 +131,41 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
   * Поставить галочку около ```Allow HTML in fields```.
 
+  * Нажать ```Import```.
+
 3. Дождаться завершения процесса создания карточек и импортировать получившиеся видео и аудио фрагменты в [collection.media](http://ankisrs.net/docs/manual.html#files) директорию программы Anki.
+
+# Экспорт просмотренной колоды в текстовый файл
+
+После просмотра колоду можно экспортировать, оставить только транскрипт и перечитать, например, на киндле.
+
+  * Предварительная настройка Sublime Text
+
+    - Установить [Sublime Text 3](https://www.sublimetext.com/3). После этого установить [Package Control](https://packagecontrol.io/installation) и с его помощью установить плагин RegReplace (в Sublime Text нажать комбинацию клавиш Ctrl+Shift+P, набрать ```Install package``` и выбрать ```Package Control: Install Package```, после этого в появившейся строке поиска набрать RegReplace и нажать Enter)
+    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Rules - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [reg_replace_rules.sublime-settings](https://db.tt/N54c6HoI)
+    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Commands - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [Default.sublime-commands](https://db.tt/o7vkF8mT)
+
+  * В Anki напротив колоды нажать на шестеренку и выбрать ```Export```
+
+  * В ```Export format``` выбрать ```Notes in Plain Text (\*.txt)``` и снять галочку с ```Include tags```
+
+  * Нажать ```Export...```
+
+  * Открыть получившийся текстовый файл в редакторе Sublime Text 3, нажать комбинацию клавиш Ctrl + Shift + P и набрать movies2anki, после этого выбрать [eng] или [eng/rus] и нажать Enter.
+
+В результате, на киндле получившийся файл будет выглядеть следующим образом: Zootopia ([1](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-1.gif), [2](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-2.gif), [3](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-3.gif)).
 
 # Просмотр карточек в AnkiDroid (версия Anki под Android)
 
 * Зайти в ```Preferences -> AnkiDroid```:
 
   * Добавить AnkiWeb аккаунт
+
   * Снять галочку с ```Fetch media on sync``` (т.к. media синхронизируется вручную)
 
 1. Карточки добавляются на компьютере, затем с помощью AnkiWeb (https://ankiweb.net) синхронизируются с AnkiDroid (без media). 
 
-  В десктопной версии и AnkiDroid у меня снята галочка с пункта ```Synchronize audio and images too```. Для того, чтобы сервис AnkiWeb и дальше оставался бесплатен, и, так как место на телефоне ограничено, то использую десктопную версию как основное хранилище, а на телефон скидываю только то, что смотрю в данный момент.
+  В десктопной версии и AnkiDroid у меня снята галочка с пункта ```Synchronize audio and images too```. Так как сервис AnkiWeb не предназначен для хранения видеофайлов, синхронизация медленная и место на телефоне ограничено, то использую десктопную версию как основное хранилище, а на телефон скидываю только то, что смотрю в данный момент.
 
 2. Чтобы перекидывать media файлы на телефоне установлен SSHDroid, а на компьютере WinSCP.
 
