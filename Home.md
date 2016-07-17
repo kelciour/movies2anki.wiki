@@ -177,4 +177,4 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
 # Контакты
 
-По вопросам и предложениям пишите на kelciour@gmail.com
+По вопросам и предложениям пишите на почту: kelciour@gmail.com
