@@ -99,7 +99,7 @@
 
 Видео по установке и настройке в Windows - https://www.youtube.com/watch?v=Uu9oT5z08Is
 
-Windows - https://github.com/kelciour/movies2anki/releases
+Windows - https://github.com/kelciour/movies2anki/releases/latest
 
 Linux & MacOS - https://github.com/kelciour/movies2anki (последняя версия скрипта, шаблон карточки (movies2anki-sample.apkg) и инструкция по установке).
 
