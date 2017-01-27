@@ -2,7 +2,15 @@
 
 Программа автоматически по английским субтитрам разбивает фильм/сериал на отдельные фрагменты (сцены/диалоги/фразы). Также автоматически создается tsv файл для импорта в Anki, содержащий английский транскрипт и русский перевод (если были добавлены русские субтитры).
 
-Инструкция к программе Anki - [Anki Essentials](https://alexvermeer.com/anki-essentials/).
+Инструкции к программе Anki: 
+
+* [Официальный мануал](https://apps.ankiweb.net/docs/manual.html)
+
+* [Перевод на русский](http://finpapa.ucoz.ru/ankitest-manual.html)
+
+* [Anki Essentials](https://alexvermeer.com/anki-essentials/)
+
+* [Книга "Fluent Forever: How to Learn Any Language Fast and Never Forget It" by Gabriel Wyner](https://fluent-forever.com/the-book/)
 
 # Возможности программы
 
@@ -41,7 +49,7 @@
 
 * Shrek (2001) - https://www.youtube.com/watch?v=ueJfsp8OkTo
 
-При просмотре на компьютере, возможно, будет полезен аддон ["Replay buttons on card"](https://ankiweb.net/shared/info/498789867).
+При просмотре на компьютере, возможно, будет полезен аддон ["Replay buttons on card"](https://ankiweb.net/shared/info/498789867) или его чуть измененная [версия](https://gist.github.com/kelciour/ce22e4d5908090f51dce537ccce35a5c), чтобы при клике файл сразу воспроизводился, а не добавлялся в очередь.
 
 # Описание интерфейса
 
