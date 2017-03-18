@@ -156,8 +156,8 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
   * Предварительная настройка Sublime Text
 
     - Установить [Sublime Text 3](https://www.sublimetext.com/3). После этого установить [Package Control](https://packagecontrol.io/installation) и с его помощью установить плагин RegReplace (в Sublime Text нажать комбинацию клавиш Ctrl+Shift+P, набрать ```Install package``` и выбрать ```Package Control: Install Package```, после этого в появившейся строке поиска набрать RegReplace и нажать Enter)
-    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Rules - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [reg_replace_rules.sublime-settings](https://db.tt/N54c6HoI)
-    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Commands - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [Default.sublime-commands](https://db.tt/o7vkF8mT)
+    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Rules - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [reg_replace_rules.sublime-settings](https://gist.github.com/kelciour/eaa87d94f038648426989fe28ebfa854)
+    - В Sublime Text выбрать меню Preferences - Package Settings - RegReplace - "Commands - User". И скопировать в открывшийся файл настроек содержимое текстового файла по ссылке - [Default.sublime-commands](https://gist.github.com/kelciour/b5c7beedc572c63b089d047414358cb8)
 
   * В Anki напротив колоды нажать на шестеренку и выбрать ```Export```
 
