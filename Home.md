@@ -167,7 +167,7 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
   * Открыть получившийся текстовый файл в редакторе Sublime Text 3, нажать комбинацию клавиш Ctrl + Shift + P и набрать movies2anki, после этого выбрать [eng] или [eng/rus] и нажать Enter.
 
-В результате, на киндле получившийся файл будет выглядеть следующим образом: Zootopia ([1](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-1.gif), [2](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-2.gif), [3](https://dl.dropboxusercontent.com/u/58886000/Images/zootopia-page-3.gif)).
+В результате, на киндле получившийся файл будет выглядеть следующим образом: [Zootopia](http://imgur.com/a/9Gbst).
 
 # Просмотр карточек в AnkiDroid (версия Anki под Android)
 
