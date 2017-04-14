@@ -10,8 +10,6 @@
 
 * [Anki Essentials](https://alexvermeer.com/anki-essentials/)
 
-* [Книга "Fluent Forever: How to Learn Any Language Fast and Never Forget It" by Gabriel Wyner](https://fluent-forever.com/the-book/)
-
 # Возможности программы
 
 * Объединение субтитров в фразы.
