@@ -151,7 +151,7 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
 # Настройка Anki
 
-  * Настройка mplayer
+  * Настроить mplayer
 
     - На десктопе (по крайней мере, на Windows 7) необходимо добавить несколько дополнительный опций в config файл видеопроигрывателя mplayer, с помощью которого Anki воспроизводит видео.  
     - Файл "config" находится в папке `C:\Program Files\Anki\mplayer` (если нет папки mplayer, то ее необходимо создать)  
@@ -161,6 +161,10 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
        ontop=yes
       ```  
     - Либо можно скачать уже модифицированный файл config по ссылке (https://gist.github.com/kelciour/ec20af331fd196e44a4bb4b9e7a5df40).
+
+  * Установить add-on "[Replay buttons on card](https://ankiweb.net/shared/info/498789867)".
+  
+  * Установить add-on "[Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731)" для более гибкой настройки горячих клавиш.
 
   * Отложить показ карточек, просмотренных ранее, т.е. показывать сначала только новые карточки
 
