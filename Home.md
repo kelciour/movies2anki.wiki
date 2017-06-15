@@ -160,7 +160,7 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
        vo=gl
        ontop=yes
       ```  
-    - Либо можно скачать уже модифицированный файл config по ссылке (https://gist.github.com/kelciour/ec20af331fd196e44a4bb4b9e7a5df40) и скопировать/переместить в папку mplayer.
+    - Либо можно скачать уже модифицированный файл config по ссылке (https://gist.github.com/kelciour/ec20af331fd196e44a4bb4b9e7a5df40).
 
   * Отложить показ карточек, просмотренных ранее, т.е. показывать сначала только новые карточки
 
