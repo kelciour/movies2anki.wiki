@@ -149,6 +149,45 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 
 3. Дождаться завершения процесса создания карточек и импортировать получившиеся видео и аудио фрагменты в [collection.media](http://ankisrs.net/docs/manual.html#files) директорию программы Anki.
 
+# Просмотр карточек в Anki
+
+* Рекомендую установить несколько аддонов:
+
+  * [Replay buttons on card](https://ankiweb.net/shared/info/498789867)  
+  * [Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731)  
+  * [Review Heatmap](https://ankiweb.net/shared/info/1771074083)
+  * [Advanced Previewer](https://ankiweb.net/shared/info/544521385)
+
+* Также, возможно, необходимо настроить mplayer ([видео](https://youtu.be/Uu9oT5z08Is?t=87))
+  
+  * Как минимум, на Windows 7 необходимо добавить несколько дополнительный опций в config файл видеопроигрывателя mplayer, с помощью которого Anki воспроизводит видео.
+  * Файл "config" находится в папке `C:\Program Files\Anki\mplayer` (если нет папки mplayer, то ее необходимо создать)
+  * Далее добавить в файл "config" строчки:
+      ```
+       vo=gl
+       ontop=yes
+      ```  
+  * Либо можно скачать уже модифицированный файл config по ссылке (https://gist.github.com/kelciour/ec20af331fd196e44a4bb4b9e7a5df40).
+
+* При просмотре лучше использовать горячие клавиши Anki:
+
+  *  Space - показать обратную сторону карточку  
+  *  3 - установить интервал Easy и перейти к следующей карточке (работает только на обратной стороне карточки)
+  *  ; - пропустить обратную сторону карточки и перейти к следующей карточке (нужен аддон [Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731))  
+  *  R - повторно воспроизвести видео/аудио
+  *  Shift + 8 - пометить карточку звездочкой  
+
+  При желании горячие клавиши можно настроить под себя, отредактировав аддон [Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731)) через меню Tools - Add-ons - Handy Answer Keys Shortcuts - Edit или Tools - Add-ons - Open Add-ons Folder и открыв в текстовом редакторе файл Handy_Answer_Keys_Shortcuts.py. Например, можно модифицировать горячие клавиши следующим образом ([исходный код](https://gist.github.com/kelciour/3fe292bf15f3ec09dee44d9459e33ca7)):  
+
+  *  3 - установить интервал Easy и перейти к следующей карточке (работает на обеих сторонах карточки)
+  *  T - пометить карточку звездочкой
+
+  Если к видеофрагментам были сгенерированы субтитры:
+
+  *  V - отключение/включение субтитров  
+  или
+  *  J - включение/отключение субтитров (если в config файл была добавлена строка ```nosub=yes``` или ```noautosub=yes```)
+
 # Просмотр карточек в AnkiDroid (версия Anki под Android)
 
 * Зайти в ```Preferences -> AnkiDroid```:
