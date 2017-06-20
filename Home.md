@@ -161,7 +161,7 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
 * Также, возможно, необходимо настроить mplayer ([видео](https://youtu.be/Uu9oT5z08Is?t=87))
   
   * Как минимум, на Windows 7 необходимо добавить несколько дополнительный опций в config файл видеопроигрывателя mplayer, с помощью которого Anki воспроизводит видео.
-  * Файл "config" находится в папке `C:\Program Files\Anki\mplayer` (если нет папки mplayer, то ее необходимо создать)
+  * Файл "config" находится в папке `C:\Program Files\Anki\mplayer` (папка mplayer и config файл в ней появится после первого запуска видеофайла). В последней версии Anki файл расположен в папке `C:\Users\<имя пользователя>\mplayer`.
   * Далее добавить в файл "config" строчки:
       ```
        vo=gl
