@@ -177,7 +177,7 @@ Linux & MacOS - https://github.com/kelciour/movies2anki (последняя ве
   *  R - повторно воспроизвести видео/аудио
   *  Shift + 8 - пометить карточку звездочкой  
 
-  При желании горячие клавиши можно настроить под себя, отредактировав аддон [Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731)) через меню Tools - Add-ons - Handy Answer Keys Shortcuts - Edit или Tools - Add-ons - Open Add-ons Folder и открыв в текстовом редакторе файл Handy_Answer_Keys_Shortcuts.py. Например, можно модифицировать горячие клавиши следующим образом ([исходный код](https://gist.github.com/kelciour/3fe292bf15f3ec09dee44d9459e33ca7)):  
+  При желании горячие клавиши можно настроить под себя, отредактировав аддон [Handy Answer Keys Shortcuts](https://ankiweb.net/shared/info/2090822731) через меню Tools - Add-ons - Handy Answer Keys Shortcuts - Edit или Tools - Add-ons - Open Add-ons Folder и открыв в текстовом редакторе файл Handy_Answer_Keys_Shortcuts.py. Например, можно модифицировать горячие клавиши следующим образом ([исходный код](https://gist.github.com/kelciour/3fe292bf15f3ec09dee44d9459e33ca7)):  
 
   *  3 - установить интервал Easy и перейти к следующей карточке (работает на обеих сторонах карточки)
   *  T - пометить карточку звездочкой
