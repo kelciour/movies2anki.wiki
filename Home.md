@@ -10,6 +10,10 @@
 
 * [Anki Essentials](https://alexvermeer.com/anki-essentials/)
 
+* [Самоучитель по Anki 2.0](http://finpapa.ucoz.ru/)
+
+* [Spaced-repetition software (SRS) | Antimoon](http://www.antimoon.com/how/srs.htm)
+
 # Возможности программы
 
 * Объединение субтитров в фразы.
